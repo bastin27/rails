@@ -2966,7 +2966,7 @@ module ActionView
       # # => <button name="button" type="submit">Create article</button>
       #
       # button(:draft, value: true)
-      # # => <button id="article_draft" name="article[draft]" value="true" type="submit">Create article</button>
+      # # => <button id="article_draft" name="article[draft]" value="true" type="submit">Create Article</button>
       #
       # button do
       #   content_tag(:strong, 'Ask me!')
@@ -2979,7 +2979,7 @@ module ActionView
       #   content_tag(:strong, text)
       # end
       # # => <button name="button" type="submit">
-      # #      <strong>Create article</strong>
+      # #      <strong>Create Article</strong>
       # #    </button>
       #
       # button(:draft, value: true) do
